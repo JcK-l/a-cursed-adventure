@@ -1,0 +1,9 @@
+[package]
+name = "a-cursed-adventure"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+engine = { path = "../engine" }
+game = { path = "../game" }
